@@ -232,7 +232,7 @@ abstract class AbstractProvider extends ActiveRecord implements ProviderInterfac
      * @param KeyChainRecord $keyChain
      * @return AbstractProvider
      */
-    public function setKeychain(KeyChainRecord $keyChain)
+    public function setKeychain(?KeyChainRecord $keyChain)
     {
         $this->populateRelation('keychain', $keyChain);
         return $this;
