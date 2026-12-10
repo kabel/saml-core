@@ -241,7 +241,7 @@ abstract class AbstractProvider extends ActiveRecord implements ProviderInterfac
     /**
      *
      */
-    public function setSite(Site $site)
+    public function setSite(?Site $site)
     {
         $this->populateRelation('site', $site);
         return $this;
